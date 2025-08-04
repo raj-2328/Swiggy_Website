@@ -1,0 +1,107 @@
+/* General Reset and Body */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Marquee Header */
+.Header-section {
+  background-color: #a5e939;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+  font-weight: bold;
+}
+
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  font-size: 1.2rem;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.marquee-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 10s linear infinite;
+}
+
+.marquee-container:hover .marquee-text {
+  animation-play-state: paused;
+  cursor: pointer;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Main App Area */
+.article-section {
+  padding: 20px;
+}
+
+/* Footer */
+.footer {
+  background-color:transparent;
+  color: white;
+  padding: 40px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.footer-section,
+.Footer-Contact,
+.footer-codition {
+  min-width: 200px;
+}
+
+.footer h4 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: hsl(11, 98%, 50%);
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer ul li:hover {
+  color: blue;
+  text-decoration: underline;
+  text-underline-offset: 4px; /
+  /* list-style-type : disc;  */
+}
+
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section,
+  .Footer-Contact,
+  .footer-codition {
+    margin-bottom: 20px;
+  }
+}

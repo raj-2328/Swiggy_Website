@@ -1,0 +1,92 @@
+/* Modal full-screen overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.6); /* semi-transparent black */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+/* Centered modal box */
+.modal-box {
+  background-color: #fff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  padding: 30px 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  overflow-y: auto;
+  max-height: 90vh;
+  position: relative;
+}
+
+/* Form elements */
+.modal-box label {
+  display: block;
+  margin-bottom: 6px;
+  margin-top: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.modal-box input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.modal-box input:focus {
+  border-color: #e1e1e0;
+  outline: none;
+}
+
+/* Error text */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Submit button */
+.modal-box button[type='submit'] {
+  margin-top: 24px;
+  width: 100%;
+  background-color: #6f986f;
+  color: rgb(10, 10, 10);
+  padding: 12px;
+  border: none;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.modal-box button[type='submit']:hover {
+  background-color: #ec2f2f;
+  transition: background-color 0.3s;
+}
+.close-btn{
+    justify-content: end;
+    background-color: white;
+    color: black;
+    align-self:flex-end;
+margin-left: 470px;
+margin-top: -10px;
+}
+
+/* Responsive tweaks */
+@media screen and (max-width: 600px) {
+  .modal-box {
+    padding: 20px 15px;
+  }
+}

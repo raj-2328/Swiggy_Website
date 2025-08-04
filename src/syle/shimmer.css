@@ -1,0 +1,57 @@
+/* Container styles */
+.shimmer-container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Flex wrapper for shimmer boxes */
+.shimmer-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Individual shimmer box */
+.shimmer-box {
+  flex: 1 1 100%;
+  max-width: 90%;
+  height: 300px;
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Responsive layout for larger screens */
+@media (min-width: 600px) {
+  .shimmer-box {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+}
+
+@media (min-width: 900px) {
+  .shimmer-box {
+    flex: 1 1 30%;
+    max-width: 30%;
+  }
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+

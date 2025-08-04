@@ -1,0 +1,204 @@
+/* Container for the whole header */
+.Main-container {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+}
+
+/* Logo */
+.main-header img {
+  width: 160px;
+  height: auto;
+}
+
+/* Navigation Bar (desktop) */
+.nav-bar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Auth buttons container */
+.auth-buttons {
+  position: relative;
+  gap: 10px;
+}
+
+.auth-buttons p {
+  margin-top: -30px;
+  margin-left: 40px;
+  position: relative;
+}
+
+.auth-buttons p span {
+  color: #ff3700;
+
+}
+
+/* Buttons */
+.auth-buttons button {
+  background-color: #fc8019;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: 100px;
+}
+
+.auth-buttons button:hover {
+  background-color: #e26a00;
+}
+
+/* Routes container */
+.Routes {
+  padding: 20px;
+}
+
+/* Hamburger icon */
+.Bar-icons {
+  color: black;
+  position: relative;
+  margin-left: -10px;
+  height: 60px;
+  width: 70px;
+  visibility: hidden;
+  cursor: pointer;
+  font-size: 22px;
+  transition-duration: 2ms;
+}
+.close-icon{
+  display: none;
+}
+
+/* ------------------------- */
+/* ✅ MOBILE STYLES */
+/* ------------------------- */
+@media (max-width: 768px) {
+  .Main-container {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+  }
+
+  .main-header img {
+  margin-bottom: 25px;
+  width: 160px;
+  height: auto;
+}
+
+.auth-buttons p {
+  margin-top: -20px;
+  margin-left: -50px;
+  display: flex;
+  position: relative;
+  width: 200px;
+}
+#logoutbutton{
+  margin-left: -180px;
+  margin-top: 30px;
+  position: relative;
+}
+
+  .nav-bar {
+    display: none;
+  }
+
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+  /* align-items: flex-start; */
+  flex-wrap: wrap;
+  margin-top:-130px; /* Move whole button group slightly up */
+  margin-left: 250px;
+  width:175px;
+
+}
+
+/* Button style */
+.auth-buttons button {
+  padding: 10px 16px;
+  background-color: #fc8019;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+}
+
+/* Optional: individual margin control */
+#signbutton {
+  margin-left: 5px;
+  position: relative;
+}
+
+#loginbutton {
+  margin-left: 2px;
+}
+
+
+  .main-header img {
+    width: 120px;
+  }
+
+  .Bar-icons {
+    margin-left: 0px;
+    padding: 20px;
+    height: 40px;
+    width: 60px;
+    visibility: visible;
+  }
+
+  /* Sliding sidebar for mobile navbar */
+  .mobile-sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px; 
+    width: 250px;
+    height:0px;
+    background-color: transparent;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    transition: left 0.3s ease-in-out;
+    /* z-index: 999; */
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobile-sidebar.open {
+    left: 0;
+  }
+
+  .mobile-sidebar .close-icon {
+    position: absolute;
+    /* top: 15px; */
+    right: 15px;
+    font-size: 26px;
+    color: #333;
+    cursor: pointer;
+    background: none;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    z-index: 1000;
+    transition: color 0.3s ease;
+  }
+
+  .mobile-sidebar .close-icon:hover {
+    color: #fc8019;
+  }
+}

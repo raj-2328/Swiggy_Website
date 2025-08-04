@@ -1,0 +1,133 @@
+.main-cantainer {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.heading {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: hsl(0, 0%, 25%);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.services {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: red;
+  font-weight: 600;
+}
+
+.information {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+  color: #444;
+  font-size: 1rem;
+}
+
+ul li {
+  margin-bottom: 0.7rem;
+}
+
+.message {
+  font-size: 1rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.checkbox {
+  margin-right: 0.6rem;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.btn-accept {
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  background-color: hsl(337, 100%, 69%);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-accept:hover {
+  background-color: hsl(0, 73%, 49%);
+}
+
+/* Responsive for tablets */
+@media (max-width: 768px) {
+  .main-cantainer {
+    padding: 1rem 1.2rem;
+    max-width: 100%;
+  }
+
+  .heading {
+    font-size: 2rem;
+  }
+
+  .information {
+    font-size: 1rem;
+  }
+
+  .services {
+    font-size: 1.5rem;
+  }
+
+  ul {
+    font-size: 0.95rem;
+  }
+
+  .btn-accept {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
+/* Responsive for phones */
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.5rem;
+  }
+
+  .information {
+    font-size: 0.9rem;
+  }
+
+  .services {
+    font-size: 1.25rem;
+  }
+
+  ul {
+    font-size: 0.9rem;
+    padding-left: 1.2rem;
+  }
+
+  .message {
+    font-size: 0.9rem;
+  }
+
+  .checkbox {
+    width: 16px;
+    height: 16px;
+  }
+}

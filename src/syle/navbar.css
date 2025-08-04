@@ -1,0 +1,76 @@
+/* Base navbar layout */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px;
+  background-color:transparent;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Individual link styling */
+.nav-link {
+  /* text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease; */
+  position: relative;
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+/* Base nav link */
+
+
+/* Underline animation */
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0%;
+  background-color:red;
+  transition: width 0.1s ease;
+}
+
+/* Hover state */
+.nav-link:hover {
+  color:crimson;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active route styling */
+.nav-link.active {
+  color: blue;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding: 10px 0;
+  }
+}

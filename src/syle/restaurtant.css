@@ -1,0 +1,186 @@
+/* restaurant.css */
+
+/* Container */
+.restaurant-card-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Search input */
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 12px;
+  margin-bottom: 25px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 50px;
+  transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Grid for cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0 10px;
+}
+
+/* Individual card */
+.item-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}
+
+.item-card h3 {
+  color: #007bff;
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.item-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.item-card p {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  flex-grow: 1;
+}
+
+/* Checkbox label and input */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: auto; /* push to bottom */
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin-right: 8px;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border: 1px solid #999;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.pagination button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.active-page {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+/* Responsive adjustments */
+
+/* For tablets */
+@media (max-width: 900px) {
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+
+  .search-input {
+    max-width: 100%;
+  }
+}
+
+/* For phones */
+@media (max-width: 600px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .item-card {
+    padding: 15px;
+  }
+}
+
+
+.categories-Data {
+  display: flex;
+  overflow-x: auto;      /* enable horizontal scroll */
+  white-space: nowrap;   /* prevent wrapping */
+  gap: 10px;
+  padding: 10px 0;
+  margin-bottom: 20px;
+  cursor: pointer;
+
+  /* Hide scrollbar for Firefox */
+  scrollbar-width: none;
+
+  /* Hide scrollbar for IE, Edge */
+  -ms-overflow-style: none;
+}
+
+/* Hide scrollbar for WebKit browsers (Chrome, Safari, Opera) */
+.categories-Data::-webkit-scrollbar {
+  display: none;
+}
+
+.items {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: #f2f2f2;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap; /* keep single line */
+  flex-shrink: 0;      /* prevent shrinking inside flexbox */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.items:hover {
+  background-color: #ddd;
+  color: #333;
+}

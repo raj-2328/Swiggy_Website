@@ -1,0 +1,118 @@
+/* Container for the button */
+.transaction-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* Open button */
+.open-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #395cdc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.open-button:hover {
+  background-color: #c594e6;
+}
+
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  margin-top: 100px;
+}
+
+/* Modal content box */
+.modal-content {
+  background-color: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Close button */
+.close-button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-button:hover {
+  color: red;
+}
+
+/* Payment list */
+.payment-options {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.payment-options li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Icons inside the list */
+.icon {
+  font-size: 30px;
+  color: #1d9cec;
+}
+
+/* Demo note */
+.note {
+  font-size: 14px;
+  color: #888;
+  margin-top: 15px;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .modal-content {
+    padding: 20px 15px;
+  }
+
+  .payment-options li {
+    font-size: 14px;
+  }
+}
